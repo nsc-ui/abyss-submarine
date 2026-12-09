@@ -1,6 +1,6 @@
 # ABYSS — Deep Water Operations
 
-ABYSS is a no-build browser submarine game reconstructed from the shared Claude conversation supplied for this task. It is a standalone HTML5 Canvas build with cinematic underwater lighting, a playable submarine, surface and deep-water zones, wildlife, islands, ships, missions, docking, crew dialogue, synthesized audio, pause and mute controls, and touch controls for phones.
+ABYSS is a cinematic browser submarine game. The canonical latest game file is the user-supplied `ABYSS_v2_final.html`, uploaded unchanged at [`dist/ABYSS_v2_final.html`](dist/ABYSS_v2_final.html). It is a 574,909-byte standalone HTML document with embedded game code, Three.js references, WebGL rendering, missions, a hanger, multiplayer entry points, and submarine controls.
 
 ## Run it
 
@@ -12,7 +12,7 @@ python3 -m http.server 4173
 
 Open <http://localhost:4173/>. There is no package install and no build step.
 
-The latest standalone upload is [`dist/abyss-latest.html`](dist/abyss-latest.html). It inlines the current HTML, CSS, and JavaScript and is exactly 600,000 bytes. The browser capture for this artifact is [`screenshots/abyss-latest-browser.webp`](screenshots/abyss-latest-browser.webp).
+The latest standalone upload is [`dist/ABYSS_v2_final.html`](dist/ABYSS_v2_final.html). The compatibility alias [`dist/abyss-latest.html`](dist/abyss-latest.html) contains the same bytes. Fresh captures are [`screenshots/abyss-v2-menu.webp`](screenshots/abyss-v2-menu.webp) and [`screenshots/abyss-v2-gameplay.webp`](screenshots/abyss-v2-gameplay.webp).
 
 See [`BUILD_NOTES.md`](BUILD_NOTES.md) for the timeline, verified model-attribution boundary, quality assessment, artifact inventory, and validation record.
 
@@ -28,7 +28,7 @@ See [`BUILD_NOTES.md`](BUILD_NOTES.md) for the timeline, verified model-attribut
 
 ## What is implemented
 
-The game loop includes a cinematic title card, spring-like camera follow, underwater depth grading, surface light, water particles, fish schooling motion, a detailed stylized submarine, a wreck scan mission, a thermal-depth mission, surface docking, islands with palms and beaches, a warship contact warning, cargo and helicopter contacts, crew radio lines, procedural sonar tones, a responsive HUD, touch input, reduced-motion CSS, and a no-title-text gameplay view.
+The attached build was verified in a browser. Its title screen, hanger menu, first-dive campaign, underwater lighting, surface caustics, bubbles, submarine model, depth HUD, objective panel, sonar, lights, camera, firing, torpedoes, special ability, pause, and sound controls render successfully.
 
 The transcript also describes a larger planned production scope: a 12-species fish catalogue, weather states, a larger island map, hanger resupply, several submarines, ships and helicopters, warship combat, multiplayer lobby tests, story missions, and a full regression harness. Those requirements are recorded in [`docs/transcript-spec.md`](docs/transcript-spec.md). The current repository keeps those expansion items explicit instead of claiming they are finished.
 
@@ -40,8 +40,9 @@ src/main.js            canvas renderer, simulation, missions, input and audio
 src/style.css          cinematic presentation and responsive controls
 test/smoke.mjs         dependency-free structural smoke test
 docs/transcript-spec.md  requirement and provenance record
-dist/abyss-latest.html   self-contained 600,000-byte browser build
-screenshots/              latest standalone-build browser capture
+dist/ABYSS_v2_final.html  canonical user-supplied game file
+dist/abyss-latest.html    byte-identical compatibility alias
+screenshots/              fresh menu and gameplay captures
 ```
 
 ## Validation
@@ -56,4 +57,4 @@ The test checks that the entry point references the modules, the main runtime ex
 
 ## Provenance
 
-The source brief came from Claude share `857f4410-dde5-4711-b8d3-6c179d9d20a3`. The shared endpoint exposed the conversation transcript, task descriptions, test notes, and file names, but not the original generated source blocks or binary attachments. This repository is therefore a clean-room reconstruction of the described project, not a byte-for-byte export of Claude's private workspace.
+The source brief came from Claude share `857f4410-dde5-4711-b8d3-6c179d9d20a3`. The original attachment supplied for this update is now the canonical game artifact. The earlier source reconstruction and transcript documentation remain in the repository as supporting provenance.

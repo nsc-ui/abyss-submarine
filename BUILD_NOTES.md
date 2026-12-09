@@ -1,47 +1,41 @@
 # ABYSS build notes
 
-## What this upload contains
+## Canonical upload
 
-The latest commit contains the complete source project, a self-contained browser build, and a fresh browser screenshot:
+The canonical latest game file is the user-supplied `ABYSS_v2_final.html`, stored unchanged at [`dist/ABYSS_v2_final.html`](dist/ABYSS_v2_final.html). The compatibility file [`dist/abyss-latest.html`](dist/abyss-latest.html) is byte-identical.
 
-- `index.html` is the source entry point.
-- `src/main.js` contains the simulation, renderer, missions, controls, wildlife, ships, docking, dialogue, and procedural audio.
-- `src/style.css` contains the cinematic HUD, menu, responsive layout, touch controls, and reduced-motion behavior.
-- `dist/abyss-latest.html` is the latest standalone build. It inlines the source HTML, CSS, and JavaScript and is exactly 600,000 bytes.
-- `screenshots/abyss-latest-browser.webp` is a browser capture of that exact standalone build.
-- `docs/transcript-spec.md` records the recovered requirements and the larger feature backlog from the Claude share.
-- `test/smoke.mjs` checks the expected game shell, runtime symbols, controls, and accessibility-related layout hooks.
+Verified size: **574,909 bytes**. That is about **562 KiB** or **574.9 KB** in decimal units.
+
+The file title is `ABYSS — Cinematic Underwater Exploration`. It contains embedded CSS and JavaScript, Three.js references, WebGL canvas rendering, an animated title sequence, submarine presentation, game HUD, campaign menu, missions, free dive, hanger, multiplayer entry points, settings, and control instructions.
+
+## Screenshots
+
+Fresh screenshots were captured from the supplied file after it was served from the repository:
+
+- [`screenshots/abyss-v2-menu.webp`](screenshots/abyss-v2-menu.webp) shows the hanger menu with Dive, Missions, Free Dive, Hangar, Multiplayer, and Settings.
+- [`screenshots/abyss-v2-gameplay.webp`](screenshots/abyss-v2-gameplay.webp) shows the first-dive underwater scene and submarine.
+- [`screenshots/abyss-latest-browser.webp`](screenshots/abyss-latest-browser.webp) is the latest gameplay capture alias.
 
 ## Time record
 
-The original Claude conversation spans 26 November through 9 December 2026 and contains many incremental implementation and testing passes. Its transcript records work on graphics, shaders, underwater effects, terrain, flora, submarine controls, creatures, missions, combat, multiplayer, landscape mode, silt effects, dolphins, hull detail, regression tests, and the later surface-world expansion.
+The original Claude conversation spans 26 November through 9 December 2026. Its transcript records many incremental passes over shaders, underwater effects, terrain, flora, submarine controls, creatures, missions, combat, multiplayer, landscape mode, silt effects, dolphins, hull detail, and regression tests.
 
-The clean-room reconstruction and upload in this repository ran from 9 December 2026 09:56:09 UTC to 09:59:57 UTC. The elapsed wall-clock time was about 3 minutes 48 seconds. That figure covers reconstruction, validation, standalone bundling, screenshot capture, Git commit, and GitHub push. It does not represent the full development time described by the original Claude conversation.
+The initial clean-room prototype and first repository upload ran from 9 December 2026 09:56:09 UTC to 09:59:57 UTC, about 3 minutes 48 seconds. The supplied `ABYSS_v2_final.html` was received later and replaced that prototype as the canonical game artifact. The attachment replacement, browser launch, menu test, first-dive test, screenshots, documentation, commit, and push took about 4 minutes from 10:01:20 UTC to 10:05 UTC.
 
 ## Model attribution
 
-The public shared transcript does not include a reliable model name or model-version field. It therefore cannot verify that the original project was made with “Sonnet 5.5 Max.” The repository must not present that claim as fact.
+The public shared transcript does not expose a reliable model name or model-version field. It cannot verify that the original file was made with “Sonnet 5.5 Max,” so the repository does not state that as a fact. The supplied file is credited as the user-provided game artifact. The earlier source reconstruction remains in the repository as supporting provenance.
 
-The uploaded standalone reconstruction was authored in this Manus session. The original conversation is credited as the product brief and source of requirements, not as a byte-for-byte source export.
+## What was verified
 
-## What is good about the current build
+The exact supplied file was opened in a browser from `/dist/ABYSS_v2_final.html`. The title screen rendered. The hanger menu rendered. The first-dive campaign rendered a playable underwater submarine scene. The visible UI included depth, speed, heading, objective, thrust, turning, rise, dive, boost, sonar, lights, camera, sound, HUD, fire, torpedo, special, pause, and right-click-fire instructions.
 
-ABYSS is immediately playable without a package install. The standalone file works from a static HTTP server and does not depend on the source tree. The game has a clear cinematic presentation, strong visual contrast, a readable mission HUD, keyboard and touch controls, surface and deep-water color changes, moving fish, islands, ships, a wreck objective, docking, contact warnings, crew dialogue, pause, mute, and procedural sonar tones.
-
-The repository is small enough to inspect and run quickly. Its source and standalone artifact are easy to separate. The smoke test prevents the main game shell from losing its controls or required HUD elements. The screenshot provides a visual record of the uploaded build.
-
-## Quality boundary
-
-This is a polished prototype and a faithful reconstruction of the recovered brief, not a finished AAA production. The transcript also describes features such as twelve distinct fish species, weather simulation, a much larger world, hanger resupply, several submarines, detailed surface combat, story-mission regression, and network multiplayer. Those items remain documented as future work unless they are present in the current source.
-
-## Verified checks
-
-The final upload passed:
+The source smoke test and JavaScript syntax check also still pass for the supporting reconstruction:
 
 ```text
 npm test
 node --check src/main.js
-Standalone browser launch at /dist/abyss-latest.html
-Exact standalone artifact size: 600,000 bytes
+Browser launch: /dist/ABYSS_v2_final.html
+Attached artifact: 574,909 bytes
 Git branch status: main matches origin/main
 ```
