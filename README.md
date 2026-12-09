@@ -12,7 +12,9 @@ python3 -m http.server 4173
 
 Open <http://localhost:4173/>. There is no package install and no build step.
 
-The latest standalone upload is [`dist/ABYSS_v2_final.html`](dist/ABYSS_v2_final.html). The compatibility alias [`dist/abyss-latest.html`](dist/abyss-latest.html) contains the same bytes. Fresh captures are [`screenshots/abyss-v2-menu.webp`](screenshots/abyss-v2-menu.webp) and [`screenshots/abyss-v2-gameplay.webp`](screenshots/abyss-v2-gameplay.webp).
+The latest standalone upload is [`dist/ABYSS_v2_final.html`](dist/ABYSS_v2_final.html). The compatibility alias [`dist/abyss-latest.html`](dist/abyss-latest.html) contains the same bytes. Fresh captures are [`screenshots/abyss-v2-menu.webp`](screenshots/abyss-v2-menu.webp) and [`screenshots/abyss-v2-gameplay.webp`](screenshots/abyss-v2-gameplay.webp). The full visual guide is [`docs/gallery.md`](docs/gallery.md).
+
+The GitHub repository is public, so the game and screenshots can be opened without signing in.
 
 See [`BUILD_NOTES.md`](BUILD_NOTES.md) for the timeline, verified model-attribution boundary, quality assessment, artifact inventory, and validation record.
 
@@ -43,6 +45,7 @@ docs/transcript-spec.md  requirement and provenance record
 dist/ABYSS_v2_final.html  canonical user-supplied game file
 dist/abyss-latest.html    byte-identical compatibility alias
 screenshots/              fresh menu and gameplay captures
+docs/gallery.md           detailed screenshot gallery and feature guide
 ```
 
 ## Validation
