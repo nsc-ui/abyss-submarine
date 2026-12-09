@@ -12,6 +12,8 @@ python3 -m http.server 4173
 
 Open <http://localhost:4173/>. There is no package install and no build step.
 
+The latest standalone upload is [`dist/abyss-latest.html`](dist/abyss-latest.html). It inlines the current HTML, CSS, and JavaScript and is exactly 600,000 bytes. The browser capture for this artifact is [`screenshots/abyss-latest-browser.webp`](screenshots/abyss-latest-browser.webp).
+
 ## Controls
 
 - `WASD` or arrow keys: steer and move.
@@ -36,6 +38,8 @@ src/main.js            canvas renderer, simulation, missions, input and audio
 src/style.css          cinematic presentation and responsive controls
 test/smoke.mjs         dependency-free structural smoke test
 docs/transcript-spec.md  requirement and provenance record
+dist/abyss-latest.html   self-contained 600,000-byte browser build
+screenshots/              latest standalone-build browser capture
 ```
 
 ## Validation
