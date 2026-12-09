@@ -14,6 +14,8 @@ Open <http://localhost:4173/>. There is no package install and no build step.
 
 The latest standalone upload is [`dist/abyss-latest.html`](dist/abyss-latest.html). It inlines the current HTML, CSS, and JavaScript and is exactly 600,000 bytes. The browser capture for this artifact is [`screenshots/abyss-latest-browser.webp`](screenshots/abyss-latest-browser.webp).
 
+See [`BUILD_NOTES.md`](BUILD_NOTES.md) for the timeline, verified model-attribution boundary, quality assessment, artifact inventory, and validation record.
+
 ## Controls
 
 - `WASD` or arrow keys: steer and move.
