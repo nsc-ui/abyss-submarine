@@ -1,0 +1,8 @@
+{
+  "name": "abyss-submarine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A cinematic no-build browser submarine exploration game reconstructed from the ABYSS brief.",
+  "type": "module",
+  "scripts": {"test": "node test/smoke.mjs", "serve": "python3 -m http.server 4173"}
+}
